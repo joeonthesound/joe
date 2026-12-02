@@ -19,6 +19,7 @@ import { createProjectModal } from "./components/project-modal.js";
 import { createProjectGrid } from "./components/project-grid.js";
 import { createAIClassification } from "./components/ai-classification.js";
 import { createWizard } from "./components/opportunity-form.js";
+import { createMultimedia } from "./components/multimedia-portfolio.js";
 import { createRenderer } from "./core/renderer.js";
 import { createRouter } from "./core/router.js";
 import "./integrations/meta-capi.js";
@@ -44,6 +45,7 @@ async function main() {
   ctx.grid = createProjectGrid(ctx);
   ctx.ai = createAIClassification(ctx);
   ctx.wizard = createWizard(ctx);
+  ctx.multimedia = createMultimedia(ctx);
   ctx.renderer = createRenderer(ctx);
   ctx.router = createRouter(ctx);
 

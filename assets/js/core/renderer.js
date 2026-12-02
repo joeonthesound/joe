@@ -189,6 +189,9 @@ export function createRenderer(ctx) {
         "</div></section>";
     },
 
+    multimediaPreview: function () { return ctx.multimedia.renderPreview(); },
+    multimediaPortfolio: function () { return ctx.multimedia.renderPortfolio(); },
+
     projects: function () {
       const ps = data.projectsSection || {};
       return '<section class="section" style="padding-top:calc(var(--header-h) + 56px)"><div class="container">' +

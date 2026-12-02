@@ -109,7 +109,10 @@
       "keywordCloud": "Palabras clave",
       "projectGallery": "Imágenes del proyecto",
       "projectVideo": "Video del proyecto",
-      "loadError": "No se pudo cargar el contenido del sitio. Si abriste el archivo con doble clic, inicia un servidor local (por ejemplo: python -m http.server 8000) y vuelve a intentarlo."
+      "loadError": "No se pudo cargar el contenido del sitio. Si abriste el archivo con doble clic, inicia un servidor local (por ejemplo: python -m http.server 8000) y vuelve a intentarlo.",
+      "multimediaPlay": "Reproducir",
+      "multimediaViewOriginal": "Ver publicación original",
+      "multimediaUnavailable": "Contenido no disponible para reproducción incrustada. Abre la publicación original."
     },
     "en": {
       "brandSub": "Marketing · AI · Web",
@@ -142,7 +145,10 @@
       "keywordCloud": "Keywords",
       "projectGallery": "Project images",
       "projectVideo": "Project video",
-      "loadError": "The site content could not be loaded. If you opened the file directly, start a local server (e.g.: python -m http.server 8000) and try again."
+      "loadError": "The site content could not be loaded. If you opened the file directly, start a local server (e.g.: python -m http.server 8000) and try again.",
+      "multimediaPlay": "Play",
+      "multimediaViewOriginal": "View original post",
+      "multimediaUnavailable": "Content unavailable for embedded playback. Open the original post."
     },
     "br": {
       "brandSub": "Marketing · IA · Web",
@@ -175,7 +181,10 @@
       "keywordCloud": "Palavras-chave",
       "projectGallery": "Imagens do projeto",
       "projectVideo": "Vídeo do projeto",
-      "loadError": "Não foi possível carregar o conteúdo do site. Se você abriu o arquivo diretamente, inicie um servidor local (ex.: python -m http.server 8000) e tente novamente."
+      "loadError": "Não foi possível carregar o conteúdo do site. Se você abriu o arquivo diretamente, inicie um servidor local (ex.: python -m http.server 8000) e tente novamente.",
+      "multimediaPlay": "Reproduzir",
+      "multimediaViewOriginal": "Ver publicação original",
+      "multimediaUnavailable": "Conteúdo indisponível para reprodução incorporada. Abra a publicação original."
     },
     "fr": {
       "brandSub": "Marketing · IA · Web",
@@ -208,7 +217,10 @@
       "keywordCloud": "Mots-clés",
       "projectGallery": "Images du projet",
       "projectVideo": "Vidéo du projet",
-      "loadError": "Le contenu du site n'a pas pu être chargé. Si vous avez ouvert le fichier directement, lancez un serveur local (ex. : python -m http.server 8000) et réessayez."
+      "loadError": "Le contenu du site n'a pas pu être chargé. Si vous avez ouvert le fichier directement, lancez un serveur local (ex. : python -m http.server 8000) et réessayez.",
+      "multimediaPlay": "Lire",
+      "multimediaViewOriginal": "Voir la publication originale",
+      "multimediaUnavailable": "Contenu indisponible en lecture intégrée. Ouvrez la publication originale."
     },
     "de": {
       "brandSub": "Marketing · KI · Web",
@@ -241,7 +253,10 @@
       "keywordCloud": "Schlüsselwörter",
       "projectGallery": "Projektbilder",
       "projectVideo": "Projektvideo",
-      "loadError": "Der Inhalt der Website konnte nicht geladen werden. Wenn Sie die Datei direkt geöffnet haben, starten Sie einen lokalen Server (z. B.: python -m http.server 8000) und versuchen Sie es erneut."
+      "loadError": "Der Inhalt der Website konnte nicht geladen werden. Wenn Sie die Datei direkt geöffnet haben, starten Sie einen lokalen Server (z. B.: python -m http.server 8000) und versuchen Sie es erneut.",
+      "multimediaPlay": "Abspielen",
+      "multimediaViewOriginal": "Originalbeitrag ansehen",
+      "multimediaUnavailable": "Inhalt nicht für eingebettete Wiedergabe verfügbar. Originalbeitrag öffnen."
     },
     "ar": {
       "brandSub": "تسويق · ذكاء اصطناعي · ويب",
@@ -274,7 +289,10 @@
       "keywordCloud": "كلمات مفتاحية",
       "projectGallery": "صور المشروع",
       "projectVideo": "فيديو المشروع",
-      "loadError": "تعذر تحميل محتوى الموقع. إذا فتحت الملف مباشرة، شغّل خادمًا محليًا (مثال: python -m http.server 8000) ثم حاول مجددًا."
+      "loadError": "تعذر تحميل محتوى الموقع. إذا فتحت الملف مباشرة، شغّل خادمًا محليًا (مثال: python -m http.server 8000) ثم حاول مجددًا.",
+      "multimediaPlay": "تشغيل",
+      "multimediaViewOriginal": "عرض المنشور الأصلي",
+      "multimediaUnavailable": "المحتوى غير متاح للتشغيل المضمّن. افتح المنشور الأصلي."
     },
     "zh": {
       "brandSub": "营销 · AI · 网页",
@@ -307,7 +325,10 @@
       "keywordCloud": "关键词",
       "projectGallery": "项目图片",
       "projectVideo": "项目视频",
-      "loadError": "无法加载网站内容。如果你是直接双击打开文件，请先启动本地服务器（例如：python -m http.server 8000）后重试。"
+      "loadError": "无法加载网站内容。如果你是直接双击打开文件，请先启动本地服务器（例如：python -m http.server 8000）后重试。",
+      "multimediaPlay": "播放",
+      "multimediaViewOriginal": "查看原帖",
+      "multimediaUnavailable": "内容无法嵌入播放。请打开原帖。"
     },
     "ja": {
       "brandSub": "マーケティング · AI · Web",
@@ -340,7 +361,10 @@
       "keywordCloud": "キーワード",
       "projectGallery": "プロジェクト画像",
       "projectVideo": "プロジェクト動画",
-      "loadError": "サイトのコンテンツを読み込めませんでした。ファイルを直接開いた場合は、ローカルサーバー（例: python -m http.server 8000）を起動して再試行してください。"
+      "loadError": "サイトのコンテンツを読み込めませんでした。ファイルを直接開いた場合は、ローカルサーバー（例: python -m http.server 8000）を起動して再試行してください。",
+      "multimediaPlay": "再生",
+      "multimediaViewOriginal": "元の投稿を見る",
+      "multimediaUnavailable": "埋め込み再生できません。元の投稿を開いてください。"
     }
   },
   "navigation": [
@@ -425,6 +449,20 @@
         "ar": "المشاريع",
         "zh": "项目",
         "ja": "プロジェクト"
+      },
+      "visible": true
+    },
+    {
+      "path": "/multimedia",
+      "label": {
+        "es": "Multimedia",
+        "br": "Multimídia",
+        "en": "Multimedia",
+        "fr": "Multimédia",
+        "de": "Multimedia",
+        "ar": "الوسائط",
+        "zh": "多媒体",
+        "ja": "マルチメディア"
       },
       "visible": true
     },
@@ -1261,26 +1299,18 @@
       "zh": "我的工作如何落地",
       "ja": "実務での仕事の見え方"
     },
-   "lead": {
-     "es": "Explora proyectos de marketing, inteligencia artificial y desarrollo web que he liderado para resolver retos reales de negocio, optimizar procesos y generar resultados medibles. Cada caso presenta el objetivo, la solución y el impacto alcanzado.",
-
-     "br": "Conheça projetos de marketing, inteligência artificial e desenvolvimento web que liderei para resolver desafios reais de negócio, otimizar processos e gerar resultados mensuráveis. Cada case apresenta o objetivo, a solução e o impacto alcançado.",
-
-     "en": "Explore marketing, artificial intelligence and web development projects I have led to solve real business challenges, streamline processes and deliver measurable results. Each case highlights the objective, the solution and the impact achieved.",
-
-     "fr": "Découvrez les projets de marketing, d’intelligence artificielle et de développement web que j’ai pilotés pour répondre à des enjeux concrets, optimiser les processus et obtenir des résultats mesurables. Chaque cas présente l’objectif, la solution et l’impact obtenu.",
-
-     "de": "Entdecken Sie Projekte aus Marketing, künstlicher Intelligenz und Webentwicklung, die ich geleitet habe, um konkrete geschäftliche Herausforderungen zu lösen, Prozesse zu optimieren und messbare Ergebnisse zu erzielen. Jeder Fall zeigt das Ziel, die Lösung und die erzielte Wirkung.",
-
-     "ar": "استكشف مشاريع في التسويق والذكاء الاصطناعي وتطوير الويب قدتها لحل تحديات أعمال حقيقية، وتحسين العمليات، وتحقيق نتائج قابلة للقياس. يعرض كل مشروع الهدف والحل والأثر الذي تم تحقيقه.",
-
-     "zh": "探索我主导的市场营销、人工智能和网站开发项目，了解这些项目如何解决真实的业务挑战、优化流程并创造可衡量的成果。每个案例都会展示项目目标、解决方案和最终成效。",
-
-     "ja": "私が主導したマーケティング、AI、Web開発のプロジェクトをご覧ください。実際のビジネス課題を解決し、業務を効率化し、測定可能な成果につなげた事例を紹介しています。各事例では、目的、解決策、得られた成果を確認できます。"
-   }
+    "lead": {
+      "es": "Explora proyectos de marketing, inteligencia artificial y desarrollo web que he liderado para resolver retos reales de negocio, optimizar procesos y generar resultados medibles. Cada caso presenta el objetivo, la solución y el impacto alcanzado.",
+      "br": "Conheça projetos de marketing, inteligência artificial e desenvolvimento web que liderei para resolver desafios reais de negócio, otimizar processos e gerar resultados mensuráveis. Cada case apresenta o objetivo, a solução e o impacto alcançado.",
+      "en": "Explore marketing, artificial intelligence and web development projects I have led to solve real business challenges, streamline processes and deliver measurable results. Each case highlights the objective, the solution and the impact achieved.",
+      "fr": "Découvrez les projets de marketing, d’intelligence artificielle et de développement web que j’ai pilotés pour répondre à des enjeux concrets, optimiser les processus et obtenir des résultats mesurables. Chaque cas présente l’objectif, la solution et l’impact obtenu.",
+      "de": "Entdecken Sie Projekte aus Marketing, künstlicher Intelligenz und Webentwicklung, die ich geleitet habe, um konkrete geschäftliche Herausforderungen zu lösen, Prozesse zu optimieren und messbare Ergebnisse zu erzielen. Jeder Fall zeigt das Ziel, die Lösung und die erzielte Wirkung.",
+      "ar": "استكشف مشاريع في التسويق والذكاء الاصطناعي وتطوير الويب قدتها لحل تحديات أعمال حقيقية، وتحسين العمليات، وتحقيق نتائج قابلة للقياس. يعرض كل مشروع الهدف والحل والأثر الذي تم تحقيقه.",
+      "zh": "探索我主导的市场营销、人工智能和网站开发项目，了解这些项目如何解决真实的业务挑战、优化流程并创造可衡量的成果。每个案例都会展示项目目标、解决方案和最终成效。",
+      "ja": "私が主導したマーケティング、AI、Web開発のプロジェクトをご覧ください。実際のビジネス課題を解決し、業務を効率化し、測定可能な成果につなげた事例を紹介しています。各事例では、目的、解決策、得られた成果を確認できます。"
+    }
   },
   "projects": [
-    
     {
       "id": "ai-business-adaptation",
       "visible": true,
@@ -1297,7 +1327,7 @@
         "en": "Implementation of digital strategies, AI automation and process redesign for companies that need to evolve."
       },
       "tags": [
-        "Ai Workflow Designer",        
+        "Ai Workflow Designer",
         "Digital Process Redesign",
         "Automatización"
       ],
@@ -1661,177 +1691,177 @@
       }
     },
     {
-  "id": "joe-on-the-sound-web",
-  "visible": true,
-  "title": {
-    "es": "Rediseño Web: Joe on the Sound",
-    "en": "Web Redesign: Joe on the Sound",
-    "fr": "Refonte Web : Joe on the Sound",
-    "de": "Web-Redesign: Joe on the Sound",
-    "pt": "Redesenho Web: Joe on the Sound",
-    "it": "Restyling Web: Joe on the Sound",
-    "ja": "ウェブサイトのリニューアル：Joe on the Sound",
-    "zh": "网站重新设计：Joe on the Sound"
-  },
-  "category": {
-    "es": "Desarrollo Web / Optimización IA / Música",
-    "en": "Web Development / AI Optimization / Music",
-    "fr": "Développement Web / Optimisation IA / Musique",
-    "de": "Webentwicklung / KI-Optimierung / Musik",
-    "pt": "Desenvolvimento Web / Otimização IA / Música",
-    "it": "Sviluppo Web / Ottimizzazione IA / Musica",
-    "ja": "ウェブ開発 / AI最適化 / 音楽",
-    "zh": "网站开发 / AI 优化 / 音乐"
-  },
-  "description": {
-    "es": "Rediseño web 'Mobile First' optimizado para IA y buscadores. Integración de Spotify dinámica y calculadora de costos para proyectos.",
-    "en": "'Mobile First' web redesign optimized for AI and search engines. Dynamic Spotify integration and project cost calculator.",
-    "fr": "Refonte web 'Mobile First' optimisée pour l'IA et les moteurs de recherche. Intégration dynamique de Spotify et calculateur de coûts.",
-    "de": "'Mobile First' Web-Redesign, optimiert für KI und Suchmaschinen. Dynamische Spotify-Integration und Projektkostenrechner.",
-    "pt": "Redesenho web 'Mobile First' otimizado para IA e motores de busca. Integração dinâmica do Spotify e calculadora de custos de projetos.",
-    "it": "Restyling web 'Mobile First' ottimizzato per l'IA e i motori di ricerca. Integrazione dinamica di Spotify e calcolatore dei costi.",
-    "ja": "AIと検索エンジン向けに最適化された「モバイルファースト」のウェブサイトリニューアル。Spotifyの動的統合とプロジェクト費用計算ツールを搭載。",
-    "zh": "针对 AI 和搜索引擎优化的“移动优先”网站重新设计。动态集成 Spotify 并提供项目成本计算器。"
-  },
-  "tags": [
-    "Desarrollo Web",
-    "Mobile First",
-    "Optimización IA",
-    "Spotify API",
-    "Calculadora de Costos",
-    "SEO"
-  ],
-  "media": {
-    "src": "",
-    "alt": {
-      "es": "Plataforma web oficial de Joe on the Sound",
-      "en": "Official Joe on the Sound web platform",
-      "fr": "Plateforme web officielle de Joe on the Sound",
-      "de": "Offizielle Webplattform von Joe on the Sound",
-      "pt": "Plataforma web oficial do Joe on the Sound",
-      "it": "Piattaforma web ufficiale di Joe on the Sound",
-      "ja": "Joe on the Sound公式ウェブプラットフォーム",
-      "zh": "Joe on the Sound 官方网络平台"
-    },
-    "title": {
-      "es": "Plataforma web Joe on the Sound",
-      "en": "Joe on the Sound Web Platform",
-      "fr": "Plateforme Web Joe on the Sound",
-      "de": "Joe on the Sound Web-Plattform",
-      "pt": "Plataforma Web Joe on the Sound",
-      "it": "Piattaforma Web Joe on the Sound",
-      "ja": "Joe on the Sound ウェブプラットフォーム",
-      "zh": "Joe on the Sound 网络平台"
-    },
-    "placeholder": {
-      "enabled": true,
-      "seoText": "Desarrollo y rediseño de sitio web musical interactivo y optimizado"
-    },
-    "r2Path": "paginahv/joe-on-the-sound-web.webp"
-  },
-  "projectUrl": "https://www.youtube.com/watch?v=IXkTD7H_yU0",
-  "projectButtonLabel": {
-    "es": "Ver proyecto",
-    "en": "View project",
-    "fr": "Voir le projet",
-    "de": "Projekt ansehen",
-    "pt": "Ver projeto",
-    "it": "Vedi progetto",
-    "ja": "プロジェクトを見る",
-    "zh": "查看项目"
-  },
-  "showProjectButton": true,
-  "extended": {
-    "paragraphs": {
-      "es": [
-        "El rediseño del sitio web para Joe on the Sound se estructuró bajo la filosofía 'Mobile First', garantizando una carga ultrarrápida y una experiencia fluida en cualquier dispositivo. El contenido fue meticulosamente optimizado no solo para el SEO tradicional, sino para que las inteligencias artificiales lo reconozcan y lo consideren en sus análisis generativos.",
-        "A nivel técnico, la plataforma consume datos dinámicamente desde Spotify a través de un archivo JSON, lo que permite mantener la discografía y los lanzamientos actualizados de forma automatizada sin necesidad de intervención manual continua.",
-        "Como valor añadido para la captación y gestión de clientes, se programó una calculadora interactiva de costos de proyectos. Esta herramienta permite que cualquier prospecto conozca de antemano el proceso de trabajo y obtenga una estimación del presupuesto, agilizando la toma de decisiones y filtrando los leads."
-      ],
-      "en": [
-        "The website redesign for Joe on the Sound was structured under a 'Mobile First' philosophy, ensuring ultra-fast loading times and a seamless experience on any device. The content was meticulously optimized not only for traditional SEO but also for artificial intelligence to recognize and include it in generative search analysis.",
-        "On a technical level, the platform dynamically loads data from Spotify via a JSON file, allowing the discography and new releases to stay automatically updated without continuous manual intervention.",
-        "As an added value for client acquisition and management, an interactive project cost calculator was developed. This tool allows any prospect to understand the workflow upfront and get an estimated budget, streamlining decision-making and qualifying leads."
-      ],
-      "fr": [
-        "La refonte du site web de Joe on the Sound a été structurée selon une philosophie « Mobile First », garantissant un chargement ultra-rapide et une expérience fluide sur n'importe quel appareil. Le contenu a été méticuleusement optimisé pour le SEO traditionnel, ainsi que pour être reconnu par les intelligences artificielles dans leurs analyses génératives.",
-        "Sur le plan technique, la plateforme charge dynamiquement les données de Spotify via un fichier JSON, permettant à la discographie et aux nouveautés de se mettre à jour automatiquement.",
-        "Pour l'acquisition et la gestion des clients, un calculateur interactif de coûts de projets a été programmé. Cet outil permet aux prospects de connaître à l'avance le processus de travail et d'obtenir un budget estimé, facilitant ainsi la prise de décision."
-      ],
-      "de": [
-        "Das Redesign der Website für Joe on the Sound wurde nach der 'Mobile First'-Philosophie strukturiert und garantiert ultraschnelle Ladezeiten auf jedem Gerät. Der Inhalt wurde sorgfältig für traditionelles SEO optimiert, aber auch so aufbereitet, dass künstliche Intelligenzen ihn in ihren generativen Analysen berücksichtigen.",
-        "Auf technischer Ebene lädt die Plattform dynamisch Daten von Spotify über eine JSON-Datei. So bleiben Diskografie und Neuveröffentlichungen automatisch auf dem neuesten Stand.",
-        "Als Mehrwert für die Kundengewinnung wurde ein interaktiver Projektkostenrechner integriert. Dieses Tool ermöglicht es Interessenten, den Arbeitsprozess im Voraus zu verstehen und einen Kostenvoranschlag zu erhalten."
-      ],
-      "pt": [
-        "O redesenho do site para Joe on the Sound foi estruturado sob a filosofia 'Mobile First', garantindo carregamento ultrarrápido e uma experiência fluida em qualquer dispositivo. O conteúdo foi meticulosamente otimizado não apenas para SEO tradicional, mas para que as inteligências artificiais o reconheçam em suas análises.",
-        "A nível técnico, a plataforma consome dados dinamicamente do Spotify por meio de um arquivo JSON, mantendo a discografia e os lançamentos atualizados automaticamente.",
-        "Como valor agregado para captação de clientes, foi programada uma calculadora interativa de custos de projetos. Essa ferramenta permite que o potencial cliente conheça antecipadamente o processo de trabalho e obtenha um orçamento estimado."
-      ],
-      "it": [
-        "Il restyling del sito web per Joe on the Sound è stato strutturato secondo la filosofia 'Mobile First', garantendo caricamenti ultra rapidi su qualsiasi dispositivo. Il contenuto è stato ottimizzato meticolosamente sia per la SEO tradizionale sia per essere riconosciuto dalle intelligenze artificiali.",
-        "A livello tecnico, la piattaforma carica dinamicamente i dati da Spotify tramite un file JSON, consentendo alla discografia di aggiornarsi automaticamente senza interventi manuali.",
-        "Come valore aggiunto per l'acquisizione dei clienti, è stato programmato un calcolatore interattivo dei costi. Questo strumento consente ai potenziali clienti di conoscere in anticipo il processo di lavoro e ottenere un preventivo stimato."
-      ],
-      "ja": [
-        "Joe on the Soundのウェブサイトのリニューアルは、「モバイルファースト」の哲学に基づいて構築され、どのデバイスでも超高速な読み込みとシームレスな体験を保証します。コンテンツは従来のSEOだけでなく、AIが生成検索分析で認識できるように最適化されています。",
-        "技術面では、JSONファイルを介してSpotifyから動的にデータを読み込むことで、手動での更新作業を必要とせず、ディスコグラフィーを自動的に最新の状態に保ちます。",
-        "顧客獲得と管理の付加価値として、インタラクティブなプロジェクト費用計算ツールが開発されました。これにより、見込み客は事前に作業プロセスを理解し、見積もりを取得できるため、意思決定が迅速化されます。"
-      ],
-      "zh": [
-        "Joe on the Sound 网站的重新设计采用“移动优先”理念，确保在任何设备上实现超快加载和流畅体验。内容经过精心优化，不仅符合传统 SEO 标准，还能被人工智能在其生成式分析中识别。",
-        "在技术层面，该平台通过 JSON 文件动态加载 Spotify 数据，从而自动保持唱片目录和新版本的更新，无需持续的人工干预。",
-        "作为获取和管理客户的附加价值，开发了一个交互式项目成本计算器。该工具让潜在客户可以提前了解工作流程并获得预估预算，从而加快决策过程。"
-      ]
-    },
-    "images": [
-      {
-        "r2Path": "paginahv/joe-on-the-sound-web-1.webp",
-        "alt": {
-          "es": "Interfaz de usuario y optimización en móvil de Joe on the Sound",
-          "en": "User interface and mobile optimization for Joe on the Sound",
-          "fr": "Interface utilisateur et optimisation mobile de Joe on the Sound",
-          "de": "Benutzeroberfläche und mobile Optimierung für Joe on the Sound",
-          "pt": "Interface de usuário e otimização móvel do Joe on the Sound",
-          "it": "Interfaccia utente e ottimizzazione mobile di Joe on the Sound",
-          "ja": "Joe on the Soundのユーザーインターフェースとモバイル最適化",
-          "zh": "Joe on the Sound 的用户界面和移动端优化"
-        },
-        "placeholder": {
-          "enabled": true,
-          "seoText": "Detalle de interfaz Mobile First y calculadora de costos"
-        }
+      "id": "joe-on-the-sound-web",
+      "visible": true,
+      "title": {
+        "es": "Rediseño Web: Joe on the Sound",
+        "en": "Web Redesign: Joe on the Sound",
+        "fr": "Refonte Web : Joe on the Sound",
+        "de": "Web-Redesign: Joe on the Sound",
+        "pt": "Redesenho Web: Joe on the Sound",
+        "it": "Restyling Web: Joe on the Sound",
+        "ja": "ウェブサイトのリニューアル：Joe on the Sound",
+        "zh": "网站重新设计：Joe on the Sound"
       },
-      {
-        "r2Path": "paginahv/joe-on-the-sound-web-2.webp",
+      "category": {
+        "es": "Desarrollo Web / Optimización IA / Música",
+        "en": "Web Development / AI Optimization / Music",
+        "fr": "Développement Web / Optimisation IA / Musique",
+        "de": "Webentwicklung / KI-Optimierung / Musik",
+        "pt": "Desenvolvimento Web / Otimização IA / Música",
+        "it": "Sviluppo Web / Ottimizzazione IA / Musica",
+        "ja": "ウェブ開発 / AI最適化 / 音楽",
+        "zh": "网站开发 / AI 优化 / 音乐"
+      },
+      "description": {
+        "es": "Rediseño web 'Mobile First' optimizado para IA y buscadores. Integración de Spotify dinámica y calculadora de costos para proyectos.",
+        "en": "'Mobile First' web redesign optimized for AI and search engines. Dynamic Spotify integration and project cost calculator.",
+        "fr": "Refonte web 'Mobile First' optimisée pour l'IA et les moteurs de recherche. Intégration dynamique de Spotify et calculateur de coûts.",
+        "de": "'Mobile First' Web-Redesign, optimiert für KI und Suchmaschinen. Dynamische Spotify-Integration und Projektkostenrechner.",
+        "pt": "Redesenho web 'Mobile First' otimizado para IA e motores de busca. Integração dinâmica do Spotify e calculadora de custos de projetos.",
+        "it": "Restyling web 'Mobile First' ottimizzato per l'IA e i motori di ricerca. Integrazione dinamica di Spotify e calcolatore dei costi.",
+        "ja": "AIと検索エンジン向けに最適化された「モバイルファースト」のウェブサイトリニューアル。Spotifyの動的統合とプロジェクト費用計算ツールを搭載。",
+        "zh": "针对 AI 和搜索引擎优化的“移动优先”网站重新设计。动态集成 Spotify 并提供项目成本计算器。"
+      },
+      "tags": [
+        "Desarrollo Web",
+        "Mobile First",
+        "Optimización IA",
+        "Spotify API",
+        "Calculadora de Costos",
+        "SEO"
+      ],
+      "media": {
+        "src": "",
         "alt": {
-          "es": "Integración JSON de Spotify y arquitectura IA",
-          "en": "Spotify JSON integration and AI architecture",
-          "fr": "Intégration JSON Spotify et architecture IA",
-          "de": "Spotify JSON-Integration und KI-Architektur",
-          "pt": "Integração JSON do Spotify e arquitetura IA",
-          "it": "Integrazione JSON di Spotify e architettura IA",
-          "ja": "SpotifyのJSON統合とAIアーキテクチャ",
-          "zh": "Spotify JSON 集成和 AI 架构"
+          "es": "Plataforma web oficial de Joe on the Sound",
+          "en": "Official Joe on the Sound web platform",
+          "fr": "Plateforme web officielle de Joe on the Sound",
+          "de": "Offizielle Webplattform von Joe on the Sound",
+          "pt": "Plataforma web oficial do Joe on the Sound",
+          "it": "Piattaforma web ufficiale di Joe on the Sound",
+          "ja": "Joe on the Sound公式ウェブプラットフォーム",
+          "zh": "Joe on the Sound 官方网络平台"
+        },
+        "title": {
+          "es": "Plataforma web Joe on the Sound",
+          "en": "Joe on the Sound Web Platform",
+          "fr": "Plateforme Web Joe on the Sound",
+          "de": "Joe on the Sound Web-Plattform",
+          "pt": "Plataforma Web Joe on the Sound",
+          "it": "Piattaforma Web Joe on the Sound",
+          "ja": "Joe on the Sound ウェブプラットフォーム",
+          "zh": "Joe on the Sound 网络平台"
         },
         "placeholder": {
           "enabled": true,
-          "seoText": "Detalle del consumo de datos API Spotify y estructura IA"
-        }
+          "seoText": "Desarrollo y rediseño de sitio web musical interactivo y optimizado"
+        },
+        "r2Path": "paginahv/joe-on-the-sound-web.webp"
+      },
+      "projectUrl": "https://www.youtube.com/watch?v=IXkTD7H_yU0",
+      "projectButtonLabel": {
+        "es": "Ver proyecto",
+        "en": "View project",
+        "fr": "Voir le projet",
+        "de": "Projekt ansehen",
+        "pt": "Ver projeto",
+        "it": "Vedi progetto",
+        "ja": "プロジェクトを見る",
+        "zh": "查看项目"
+      },
+      "showProjectButton": true,
+      "extended": {
+        "paragraphs": {
+          "es": [
+            "El rediseño del sitio web para Joe on the Sound se estructuró bajo la filosofía 'Mobile First', garantizando una carga ultrarrápida y una experiencia fluida en cualquier dispositivo. El contenido fue meticulosamente optimizado no solo para el SEO tradicional, sino para que las inteligencias artificiales lo reconozcan y lo consideren en sus análisis generativos.",
+            "A nivel técnico, la plataforma consume datos dinámicamente desde Spotify a través de un archivo JSON, lo que permite mantener la discografía y los lanzamientos actualizados de forma automatizada sin necesidad de intervención manual continua.",
+            "Como valor añadido para la captación y gestión de clientes, se programó una calculadora interactiva de costos de proyectos. Esta herramienta permite que cualquier prospecto conozca de antemano el proceso de trabajo y obtenga una estimación del presupuesto, agilizando la toma de decisiones y filtrando los leads."
+          ],
+          "en": [
+            "The website redesign for Joe on the Sound was structured under a 'Mobile First' philosophy, ensuring ultra-fast loading times and a seamless experience on any device. The content was meticulously optimized not only for traditional SEO but also for artificial intelligence to recognize and include it in generative search analysis.",
+            "On a technical level, the platform dynamically loads data from Spotify via a JSON file, allowing the discography and new releases to stay automatically updated without continuous manual intervention.",
+            "As an added value for client acquisition and management, an interactive project cost calculator was developed. This tool allows any prospect to understand the workflow upfront and get an estimated budget, streamlining decision-making and qualifying leads."
+          ],
+          "fr": [
+            "La refonte du site web de Joe on the Sound a été structurée selon une philosophie « Mobile First », garantissant un chargement ultra-rapide et une expérience fluide sur n'importe quel appareil. Le contenu a été méticuleusement optimisé pour le SEO traditionnel, ainsi que pour être reconnu par les intelligences artificielles dans leurs analyses génératives.",
+            "Sur le plan technique, la plateforme charge dynamiquement les données de Spotify via un fichier JSON, permettant à la discographie et aux nouveautés de se mettre à jour automatiquement.",
+            "Pour l'acquisition et la gestion des clients, un calculateur interactif de coûts de projets a été programmé. Cet outil permet aux prospects de connaître à l'avance le processus de travail et d'obtenir un budget estimé, facilitant ainsi la prise de décision."
+          ],
+          "de": [
+            "Das Redesign der Website für Joe on the Sound wurde nach der 'Mobile First'-Philosophie strukturiert und garantiert ultraschnelle Ladezeiten auf jedem Gerät. Der Inhalt wurde sorgfältig für traditionelles SEO optimiert, aber auch so aufbereitet, dass künstliche Intelligenzen ihn in ihren generativen Analysen berücksichtigen.",
+            "Auf technischer Ebene lädt die Plattform dynamisch Daten von Spotify über eine JSON-Datei. So bleiben Diskografie und Neuveröffentlichungen automatisch auf dem neuesten Stand.",
+            "Als Mehrwert für die Kundengewinnung wurde ein interaktiver Projektkostenrechner integriert. Dieses Tool ermöglicht es Interessenten, den Arbeitsprozess im Voraus zu verstehen und einen Kostenvoranschlag zu erhalten."
+          ],
+          "pt": [
+            "O redesenho do site para Joe on the Sound foi estruturado sob a filosofia 'Mobile First', garantindo carregamento ultrarrápido e uma experiência fluida em qualquer dispositivo. O conteúdo foi meticulosamente otimizado não apenas para SEO tradicional, mas para que as inteligências artificiais o reconheçam em suas análises.",
+            "A nível técnico, a plataforma consome dados dinamicamente do Spotify por meio de um arquivo JSON, mantendo a discografia e os lançamentos atualizados automaticamente.",
+            "Como valor agregado para captação de clientes, foi programada uma calculadora interativa de custos de projetos. Essa ferramenta permite que o potencial cliente conheça antecipadamente o processo de trabalho e obtenha um orçamento estimado."
+          ],
+          "it": [
+            "Il restyling del sito web per Joe on the Sound è stato strutturato secondo la filosofia 'Mobile First', garantendo caricamenti ultra rapidi su qualsiasi dispositivo. Il contenuto è stato ottimizzato meticolosamente sia per la SEO tradizionale sia per essere riconosciuto dalle intelligenze artificiali.",
+            "A livello tecnico, la piattaforma carica dinamicamente i dati da Spotify tramite un file JSON, consentendo alla discografia di aggiornarsi automaticamente senza interventi manuali.",
+            "Come valore aggiunto per l'acquisizione dei clienti, è stato programmato un calcolatore interattivo dei costi. Questo strumento consente ai potenziali clienti di conoscere in anticipo il processo di lavoro e ottenere un preventivo stimato."
+          ],
+          "ja": [
+            "Joe on the Soundのウェブサイトのリニューアルは、「モバイルファースト」の哲学に基づいて構築され、どのデバイスでも超高速な読み込みとシームレスな体験を保証します。コンテンツは従来のSEOだけでなく、AIが生成検索分析で認識できるように最適化されています。",
+            "技術面では、JSONファイルを介してSpotifyから動的にデータを読み込むことで、手動での更新作業を必要とせず、ディスコグラフィーを自動的に最新の状態に保ちます。",
+            "顧客獲得と管理の付加価値として、インタラクティブなプロジェクト費用計算ツールが開発されました。これにより、見込み客は事前に作業プロセスを理解し、見積もりを取得できるため、意思決定が迅速化されます。"
+          ],
+          "zh": [
+            "Joe on the Sound 网站的重新设计采用“移动优先”理念，确保在任何设备上实现超快加载和流畅体验。内容经过精心优化，不仅符合传统 SEO 标准，还能被人工智能在其生成式分析中识别。",
+            "在技术层面，该平台通过 JSON 文件动态加载 Spotify 数据，从而自动保持唱片目录和新版本的更新，无需持续的人工干预。",
+            "作为获取和管理客户的附加价值，开发了一个交互式项目成本计算器。该工具让潜在客户可以提前了解工作流程并获得预估预算，从而加快决策过程。"
+          ]
+        },
+        "images": [
+          {
+            "r2Path": "paginahv/joe-on-the-sound-web-1.webp",
+            "alt": {
+              "es": "Interfaz de usuario y optimización en móvil de Joe on the Sound",
+              "en": "User interface and mobile optimization for Joe on the Sound",
+              "fr": "Interface utilisateur et optimisation mobile de Joe on the Sound",
+              "de": "Benutzeroberfläche und mobile Optimierung für Joe on the Sound",
+              "pt": "Interface de usuário e otimização móvel do Joe on the Sound",
+              "it": "Interfaccia utente e ottimizzazione mobile di Joe on the Sound",
+              "ja": "Joe on the Soundのユーザーインターフェースとモバイル最適化",
+              "zh": "Joe on the Sound 的用户界面和移动端优化"
+            },
+            "placeholder": {
+              "enabled": true,
+              "seoText": "Detalle de interfaz Mobile First y calculadora de costos"
+            }
+          },
+          {
+            "r2Path": "paginahv/joe-on-the-sound-web-2.webp",
+            "alt": {
+              "es": "Integración JSON de Spotify y arquitectura IA",
+              "en": "Spotify JSON integration and AI architecture",
+              "fr": "Intégration JSON Spotify et architecture IA",
+              "de": "Spotify JSON-Integration und KI-Architektur",
+              "pt": "Integração JSON do Spotify e arquitetura IA",
+              "it": "Integrazione JSON di Spotify e architettura IA",
+              "ja": "SpotifyのJSON統合とAIアーキテクチャ",
+              "zh": "Spotify JSON 集成和 AI 架构"
+            },
+            "placeholder": {
+              "enabled": true,
+              "seoText": "Detalle del consumo de datos API Spotify y estructura IA"
+            }
+          }
+        ],
+        "keywords": [
+          "Desarrollo Web",
+          "Mobile First",
+          "Optimización SEO",
+          "Generative AI SEO",
+          "Spotify API",
+          "Calculadora de presupuesto",
+          "Joe on the Sound",
+          "JSON integration"
+        ],
+        "youtubeId": "IXkTD7H_yU0"
       }
-    ],
-    "keywords": [
-      "Desarrollo Web",
-      "Mobile First",
-      "Optimización SEO",
-      "Generative AI SEO",
-      "Spotify API",
-      "Calculadora de presupuesto",
-      "Joe on the Sound",
-      "JSON integration"
-    ],
-    "youtubeId": "IXkTD7H_yU0"
-  }
     },
     {
       "_comment_start": "========== INICIO DEL PROYECTO: CIRUGÍA GINECOLÓGICA ==========",
@@ -2008,179 +2038,178 @@
       "_comment_end": "========== FIN DEL PROYECTO: CIRUGÍA GINECOLÓGICA =========="
     },
     {
-  "id": "mimo-senior-geo-platform",
-  "visible": true,
-  "title": {
-    "es": "Plataforma web estática y optimización GEO (Mimo Senior)",
-    "br": "Plataforma web estática e otimização GEO (Mimo Senior)",
-    "en": "Static web platform and GEO optimization (Mimo Senior)",
-    "fr": "Plateforme web statique et optimisation GEO (Mimo Senior)",
-    "de": "Statische Webplattform und GEO-Optimierung (Mimo Senior)",
-    "ar": "منصة ويب ثابتة وتحسين محركات البحث التوليدية GEO (Mimo Senior)",
-    "zh": "静态Web平台与GEO生成式引擎优化 (Mimo Senior)",
-    "ja": "静的WebプラットフォームとGEO生成AI最適化 (Mimo Senior)"
-  },
-  "category": {
-    "es": "Desarrollo Web / IA aplicada",
-    "br": "Desenvolvimento Web / IA aplicada",
-    "en": "Web Development / Applied AI",
-    "fr": "Développement Web / IA appliquée",
-    "de": "Webentwicklung / Angewandte KI",
-    "ar": "تطوير الويب / الذكاء الاصطناعي التطبيقي",
-    "zh": "Web开发 / 应用人工智能",
-    "ja": "Web開発 / 応用AI"
-  },
-  "description": {
-    "es": "Desarrollo de un sitio bilingüe mobile-first de alto rendimiento y optimización para motores de búsqueda generativos (IA) con conversión directa.",
-    "br": "Desenvolvimento de um site bilíngue mobile-first de alta performance e otimização para motores de busca generativos (IA) com conversão direta.",
-    "en": "Development of a high-performance bilingual mobile-first website and optimization for generative search engines (AI) with direct conversion.",
-    "fr": "Développement d'un site bilingue mobile-first de haute performance et optimisation pour les moteurs de recherche génératifs (IA) avec conversion directe.",
-    "de": "Entwicklung einer leistungsstarken, zweisprachigen Mobile-First-Website und Optimierung für generative Suchmaschinen (KI) mit direkter Konversion.",
-    "ar": "تطوير موقع ويب ثنائي اللغة ومتوافق أولاً مع الهواتف المحمولة وعالي الأداء، مع تحسينه لمحركات البحث التوليدية (الذكاء الاصطناعي) لتحقيق تحويل مباشر.",
-    "zh": "开发高性能、移动优先的双语静态网站，并针对生成式AI搜索引擎（GEO）进行优化以实现直接转化。",
-    "ja": "高性能なモバイルファースト・バイリンガル静的サイトの開発、および直接的なコンバージョンを実現する生成AI検索エンジン（GEO）への最適化。"
-  },
-  "tags": [
-    "Vanilla JS",
-    "GEO (Generative Engine Optimization)",
-    "Node.js Build",
-    "Data-Driven Architecture"
-  ],
-  "media": {
-    "src": "",
-    "alt": {
-      "es": "Interfaz de la plataforma web mobile-first de Mimo Senior",
-      "br": "Interface da plataforma web mobile-first da Mimo Senior",
-      "en": "Mimo Senior mobile-first web platform interface",
-      "fr": "Interface de la plateforme web mobile-first de Mimo Senior",
-      "de": "Schnittstelle der Mobile-First-Webplattform von Mimo Senior",
-      "ar": "واجهة منصة الويب المتوافقة أولاً مع الهواتف المحمولة لـ Mimo Senior",
-      "zh": "Mimo Senior 移动优先Web平台界面",
-      "ja": "Mimo Senior モバイルファーストWebプラットフォームのインターフェース"
-    },
-    "title": {
-      "es": "Plataforma Web Mimo Senior",
-      "br": "Plataforma Web Mimo Senior",
-      "en": "Mimo Senior Web Platform",
-      "fr": "Plateforme Web Mimo Senior",
-      "de": "Mimo Senior Webplattform",
-      "ar": "منصة الويب Mimo Senior",
-      "zh": "Mimo Senior Web平台",
-      "ja": "Mimo Senior Webプラットフォーム"
-    },
-    "placeholder": {
-      "enabled": true,
-      "seoText": "Desarrollo web estático bilingüe y optimización para respuestas de inteligencia artificial (GEO)"
-    },
-    "r2Path": "paginahv/sr-0.webp"
-  },
-  "projectUrl": "https://mimosenior.com/",
-  "projectButtonLabel": {
-    "es": "Ver sitio web",
-    "br": "Ver site",
-    "en": "View website",
-    "fr": "Voir le site web",
-    "de": "Website anzeigen",
-    "ar": "عرض الموقع الإلكتروني",
-    "zh": "访问网站",
-    "ja": "Webサイトを見る"
-  },
-  "showProjectButton": true,
-  "extended": {
-    "paragraphs": {
-      "es": [
-        "Mimo Senior requería una plataforma web bilingüe (español/inglés) y optimizada para dispositivos móviles que pudiera actualizarse de forma masiva sin la sobrecarga, vulnerabilidades ni costes de mantenimiento de un CMS tradicional o una base de datos. Para resolverlo, diseñé una arquitectura a medida basada en una 'fuente única de verdad': un solo archivo estructurado en JSON (site-data.json). Mediante un script de construcción personalizado en Node.js, todo el contenido, el SEO y las traducciones se validan y se prerenderizan en un build que genera código HTML, CSS y Vanilla JS puramente estático, garantizando la máxima velocidad de carga y una seguridad infranqueable.",
-        "A pesar de carecer de frameworks pesados en producción, el sitio web ofrece una experiencia dinámica altamente interactiva para el usuario final. Desarrollé herramientas nativas y ligeras integradas en el flujo de navegación, incluyendo formularios estructurados por pasos, asistentes de selección condicionales basados en las necesidades del cliente y una calculadora de consumos automatizada. Todo este ecosistema converge de forma fluida hacia la generación de resúmenes de pedidos listos para ser enviados mediante la API nativa de WhatsApp, acortando drásticamente la brecha de conversión en el canal de atención al cliente.",
-        "La ligereza del código y una rigurosa estructura de datos estructurados (Schema.org) no solo optimizaron el rendimiento técnico, sino que desbloquearon un rendimiento comercial extraordinario. A solo 6 días de su lanzamiento, la plataforma logró integrarse con éxito en las búsquedas avanzadas de Google y en los nuevos resultados generativos de Inteligencia Artificial mediante técnicas de GEO (Generative Engine Optimization). El impacto directo de esta estrategia se tradujo en una captación orgánica inmediata, registrando nuevas ventas para el cliente en menos de una semana desde la publicación del proyecto."
-      ],
-      "br": [
-        "A Mimo Senior exigia uma plataforma web bilíngue (espanhol/inglês) e otimizada para dispositivos móveis que pudesse ser atualizada massivamente sem a sobrecarga, vulnerabilidades ou custos de manutenção de um CMS tradicional ou banco de dados. Para resolver isso, desenvolvi uma arquitetura sob medida baseada em uma 'fonte única da verdade': um único arquivo JSON estruturado (site-data.json). Por meio de um script de compilação personalizado em Node.js, todo o conteúdo, SEO e traduções são validados e pré-renderizados em um build que gera código HTML, CSS e Vanilla JS puramente estático, garantindo máxima velocidade de carregamento e segurança blindada.",
-        "Apesar da ausência de frameworks pesados em produção, o site oferece uma experiência dinâmica altamente interativa para o usuário final. Desenvolvi ferramentas nativas e leves integradas ao fluxo de navegação, incluindo formulários estruturados em etapas, assistentes de seleção condicionais baseados nas necessidades do cliente e uma calculadora de consumo automatizada. Todo esse ecossistema converge de forma fluida para a geração de resumos de pedidos prontos para serem enviados via API nativa do WhatsApp, reduzindo drasticamente a lacuna de conversão no canal de atendimento ao cliente.",
-        "A leveza do código e uma estrutura rigorosa de dados estruturados (Schema.org) não apenas otimizaram o desempenho técnico, mas também desbloquearam um resultado comercial extraordinário. Apenas 6 dias após o seu lançamento, a plataforma integrou-se com sucesso nas buscas avançadas do Google e nos novos resultados generativos de Inteligência Artificial por meio de técnicas de GEO (Generative Engine Optimization). O impacto direto dessa estratégia traduziu-se em captação orgânica imediata, registrando novas vendas para o cliente em menos de uma semana desde a publicação do projeto."
-      ],
-      "en": [
-        "Mimo Senior required a bilingual (Spanish/English) and mobile-optimized web platform that could be updated massively without the overhead, vulnerabilities, or maintenance costs of a traditional CMS or database. To solve this, I designed a custom architecture based on a 'single source of truth': a single structured JSON file (site-data.json). Using a custom build script in Node.js, all content, SEO, and translations are validated and pre-rendered into a build that generates purely static HTML, CSS, and Vanilla JS, ensuring maximum loading speed and bulletproof security.",
-        "Despite lacking heavy frameworks in production, the website delivers a highly interactive and dynamic experience for the end user. I developed native, lightweight tools integrated into the navigation flow, including multi-step structured forms, conditional selection assistants based on user needs, and an automated consumption calculator. This entire ecosystem converges seamlessly toward generating order summaries ready to be sent via the native WhatsApp API, drastically shortening the conversion gap in the customer service channel.",
-        "The lightweight code and a rigorous structured data implementation (Schema.org) not only optimized technical performance but also unlocked extraordinary commercial results. Just 6 days after its launch, the platform successfully integrated into Google advanced searches and the new AI generative results through GEO (Generative Engine Optimization) techniques. The direct impact of this strategy translated into immediate organic acquisition, driving new sales for the client in less than a week since the project was published."
-      ],
-      "fr": [
-        "Mimo Senior exigeait une plateforme web bilingue (espagnol/anglais) et optimisée pour les mobiles qui puisse être mise à jour massivement sans les lourdeurs, vulnérabilités ou coûts de maintenance d'un CMS traditionnel ou d'une base de données. Pour y répondre, j'ai conçu une architecture sur mesure basée sur une 'source unique de vérité' : un seul fichier JSON structuré (site-data.json). Grâce à un script de construction personnalisé en Node.js, tout le contenu, le référencement (SEO) et les traductions sont validés et pré-rendus dans un build qui génère du code HTML, CSS et Vanilla JS purement statique, garantissant une vitesse de chargement maximale et une sécurité absolue.",
-        "Bien que la production soit exempte de frameworks lourds, le site web offre une expérience dynamique et hautement interactive pour l'utilisateur final. J'ai développé des outils natifs et légers intégrés au flux de navigation, notamment des formulaires structurés par étapes, des assistants de sélection conditionnels basés sur les besoins des clients et un calculateur de consommation automatisé. Tout cet écosystème converge de manière fluide vers la génération de résumés de commandes prêts à être envoyés via l'API native de WhatsApp, réduisant considérablement le délai de conversion dans le canal de service client.",
-        "La légèreté du code et une implémentation rigoureuse des données structurées (Schema.org) ont non seulement optimisé les performances techniques, mais ont également généré des résultats commerciaux extraordinaires. À peine 6 jours après son lancement, la plateforme s'est intégrée avec succès dans les recherches avancées de Google et dans les nouveaux résultats génératifs de l'Intelligence Artificielle grâce aux techniques de GEO (Generative Engine Optimization). L'impact direct de cette stratégie s'est traduit par une acquisition organique immédiate, enregistrant de nouvelles ventes pour le client en moins d'une semaine après la publication du projet."
-      ],
-      "de": [
-        "Mimo Senior benötigte eine zweisprachige (Spanisch/Englisch) und für Mobilgeräte optimierte Webplattform, die ohne den Overhead, die Schwachstellen oder die Wartungskosten eines traditionellen CMS oder einer Datenbank massiv aktualisiert werden konnte. Um dies zu lösen, habe ich eine maßgeschneiderte Architektur entwickelt, die auf einer 'Single Source of Truth' basiert: einer einzigen strukturierten JSON-Datei (site-data.json). Über ein benutzerdefiniertes Build-Skript in Node.js werden alle Inhalte, SEO-Daten und Übersetzungen validiert und in einem Build vorgerendert, der rein statischen HTML-, CSS- und Vanilla-JS-Code erzeugt. Dies garantiert maximale Ladegeschwindigkeit und absolute Sicherheit.",
-        "Obwohl in der Produktionsumgebung auf schwere Frameworks verzichtet wurde, bietet die Website dem Endnutzer ein hochgradig interaktives und dynamisches Erlebnis. Ich habe native, leichtgewichtige Tools entwickelt, die in den Navigationsfluss integriert sind, darunter mehrstufige strukturierte Formulare, bedingte Auswahlassistenten basierend auf den Kundenbedürfnissen und ein automatisierter Verbrauchsrechner. Dieses gesamte Ökosystem führt nahtlos zur Erstellung von Bestellzusammenfassungen, die über die native WhatsApp-API versendet werden können, wodurch die Konversionslücke im Kundenservice-Kanal drastisch verkürzt wird.",
-        "Der schlanke Code und eine konsequente Implementierung strukturierter Daten (Schema.org) optimierten nicht nur die technische Performance, sondern führten auch zu außergewöhnlichen kommerziellen Ergebnissen. Nur 6 Tage nach dem Start wurde die Plattform durch GEO-Techniken (Generative Engine Optimization) erfolgreich in die erweiterten Google-Suchen und die neuen generativen KI-Ergebnisse integriert. Die direkte Auswirkung dieser Strategie zeigte sich in einer sofortigen organischen Nutzergewinnung, die dem Kunden in weniger als einer Woche nach Veröffentlichung des Projekts neue Umsätze einbrachte."
-      ],
-      "ar": [
-        "كان مشروع Mimo Senior يتطلب منصة ويب ثنائية اللغة (الإسبانية/الإنجليزية) ومحسنة للهواتف المحمولة تتيح تحديث المحتوى بشكل شامل دون أعباء أو ثغرات أو تكاليف صيانة أنظمة إدارة المحتوى التقليدية (CMS) أو قواعد البيانات. ولحل هذه المشكلة، قمت بتصميم بنية مخصصة تعتمد على 'مصدر واحد للحقيقة': ملف JSON مهيكل واحد (site-data.json). ومن خلال برنامج نصي مخصص للبناء في Node.js، يتم التحقق من صحة المحتوى بالكامل وتحسين محركات البحث والترجمات، ثم يتم عرضها مسبقًا لإنتاج أكواد HTML وCSS وVanilla JS استاتيكية تمامًا، مما يضمن أقصى سرعة تحميل وأمانًا مطلقًا.",
-        "على الرغم من خلو الموقع من أطر العمل الثقيلة في مرحلة الإنتاج، إلا أنه يقدم تجربة ديناميكية وتفاعلية للغاية للمستخدم النهائي. لقد قمت بتطوير أدوات مدمجة وخفيفة الوزن داخل مسار التصفح، بما في ذلك نماذج منظمة ومقسمة إلى خطوات، ومساعدي اختيار مشروطين يعتمدون على احتياجات العميل، وحاسبة استهلاك مؤتمتة. يتقارب هذا النظام البيئي بأكمله بسلاسة نحو إنشاء ملخصات طلبات جاهزة للإرسال عبر واجهة برمجة تطبيقات WhatsApp الأصلية، مما يقلص فجوة التحويل في قنوات خدمة العملاء بشكل كبير.",
-        "إن خفة الكود والالتزام الصارم ببنية البيانات المنظمة (Schema.org) لم تقتصر على تحسين الأداء التقني فحسب، بل حققت أيضًا نتائج تجارية استثنائية. فبعد 6 أيام فقط من إطلاقها، نجحت المنصة في الاندماد ضمن عمليات البحث المتقدمة في Google وفي نتائج الذكاء الاصطناعي التوليدي الجديدة باستخدام تقنيات GEO (تحسين محركات البحث التوليدية). وقد تُرجم الأثر المباشر لهذه الاستراتيجية إلى جذب فوري للعملاء بشكل طبيعي، ومبيعات جديدة لصالح العميل في أقل من أسبوع من نشر المشروع."
-      ],
-      "zh": [
-        "Mimo Senior 需要一个双语（西班牙语/英语）且移动优先的Web平台，能够进行大规模内容更新，同时免受传统CMS或数据库带来的系统冗余、安全漏洞或高昂维护成本的困扰。为此，我设计了一种基于“单一事实来源”的定制架构：一个结构化的JSON文件（site-data.json）。通过Node.js编写的自定义构建脚本，所有内容、SEO和翻译在构建阶段即完成验证和预渲染，最终生成纯静态的HTML、CSS和Vanilla JS代码，从而确保了极速的加载响应和坚不可摧的安全性。",
-        "尽管在生产环境中没有使用任何笨重的第三方框架，该网站依然为最终用户提供了高度互动和动态的流畅体验。我开发了深度整合在导航流程中的原生轻量化工具，包括分步式结构化表单、基于用户需求的条件分支选择助手以及自动化消耗计算器。整个生态系统无缝对接，最终生成可直接通过本地WhatsApp API发送的订单摘要，大幅缩短了客户服务渠道中的转化路径。",
-        "轻量化的代码和严谨的结构化数据（Schema.org）不仅最大化了技术性能，更解锁了惊人的商业表现。在网站上线仅6天后，该平台便通过GEO（生成式引擎优化）技术成功切入Google高级搜索及全新的人工智能生成式搜索结果中。这一策略的直接影响迅速转化为即时性的自然流量获取，在项目发布不到一周的时间内便为客户带来了全新的实质性销售转化。"
-      ],
-      "ja": [
-        "Mimo Seniorは、従来のCMSやデータベースがもたらすシステム負荷、脆弱性、メンテナンスコストを排除しつつ、大量のコンテンツを更新できる、バイリンガル（スペイン語/英語）かつモバイルに最適化されたWebプラットフォームを必要としていました。これを解決するため、「単一の真実のソース」となる1つの構造化されたJSONファイル（site-data.json）をベースにしたカスタムアーキテクチャを設計しました。Node.jsによる独自のビルドスクリプトを用いて、すべてのコンテンツ、SEO、翻訳をビルド時に検証・プリレンダリングし、純粋な静的HTML、CSS、Vanilla JSコードを出力することで、圧倒的な表示速度 feather と強固なセキュリティを担保しました。",
-        "本番環境に重いフレームワークを一切導入していないにもかかわらず、エンドユーザーに高度なインタラクティブ性とダイナミックな体験を提供します。ナビゲーションフローにシームレスに組み込まれた、ステップ型フォーム、ユーザーのニーズに応じた条件分岐型選択アシスタント、自動消費量計算ツールなどの軽量なネイティブ機能を開発しました。このエコシステム全体が、WhatsAppのネイティブAPIを介して即座に送信できる注文サマリーの生成へとスムーズに繋がり、カスタマーサービスにおけるコンバージョンへの障壁を劇的に短縮しています。",
-        "コードの軽量化と構造化データ（Schema.org）の厳格な設計は、技術的パフォーマンスを最適化しただけでなく、驚異的な商業成果をもたらしました。ローンチからわずか6日後、このプラットフォームはGEO（生成AI検索エンジン最適化）技術を通じて、Googleの高度な検索や新しいAIの生成結果へのインデックスに成功しました。この戦略の直接的な効果は、即座のオーガニック獲得へと繋がり、プロジェクト公開から1週間足らずでクライアントに新しい売上をもたらしました。"
-      ]
-    },
-    "images": [
-      {
-        "r2Path": "paginahv/sr-1.webp",
-        "alt": {
-          "es": "Resultados de búsqueda generativa por IA (GEO) para Mimo Senior — Captura 1",
-          "br": "Resultados de busca generativa por IA (GEO) para Mimo Senior — Captura 1",
-          "en": "Generative AI search results (GEO) for Mimo Senior — Screenshot 1",
-          "fr": "Résultats de recherche générative par IA (GEO) pour Mimo Senior — Capture 1",
-          "de": "Generative KI-Suchergebnisse (GEO) für Mimo Senior — Screenshot 1",
-          "ar": "نتائج البحث التوليدي بالذكاء الاصطناعي (GEO) لـ Mimo Senior - لقطة شاشة 1",
-          "zh": "Mimo Senior 生成式AI搜索结果 (GEO) — 截图 1",
-          "ja": "Mimo Senior 生成AI検索結果 (GEO) — スクリーンショット 1"
-        },
-        "placeholder": {
-          "enabled": true,
-          "seoText": "Optimización GEO para posicionamiento en respuestas de Inteligencia Artificial"
-        }
+      "id": "mimo-senior-geo-platform",
+      "visible": true,
+      "title": {
+        "es": "Plataforma web estática y optimización GEO (Mimo Senior)",
+        "br": "Plataforma web estática e otimização GEO (Mimo Senior)",
+        "en": "Static web platform and GEO optimization (Mimo Senior)",
+        "fr": "Plateforme web statique et optimisation GEO (Mimo Senior)",
+        "de": "Statische Webplattform und GEO-Optimierung (Mimo Senior)",
+        "ar": "منصة ويب ثابتة وتحسين محركات البحث التوليدية GEO (Mimo Senior)",
+        "zh": "静态Web平台与GEO生成式引擎优化 (Mimo Senior)",
+        "ja": "静的WebプラットフォームとGEO生成AI最適化 (Mimo Senior)"
       },
-      {
-        "r2Path": "paginahv/sr-2.webp",
+      "category": {
+        "es": "Desarrollo Web / IA aplicada",
+        "br": "Desenvolvimento Web / IA aplicada",
+        "en": "Web Development / Applied AI",
+        "fr": "Développement Web / IA appliquée",
+        "de": "Webentwicklung / Angewandte KI",
+        "ar": "تطوير الويب / الذكاء الاصطناعي التطبيقي",
+        "zh": "Web开发 / 应用人工智能",
+        "ja": "Web開発 / 応用AI"
+      },
+      "description": {
+        "es": "Desarrollo de un sitio bilingüe mobile-first de alto rendimiento y optimización para motores de búsqueda generativos (IA) con conversión directa.",
+        "br": "Desenvolvimento de um site bilíngue mobile-first de alta performance e otimização para motores de busca generativos (IA) com conversão direta.",
+        "en": "Development of a high-performance bilingual mobile-first website and optimization for generative search engines (AI) with direct conversion.",
+        "fr": "Développement d'un site bilingue mobile-first de haute performance et optimisation pour les moteurs de recherche génératifs (IA) avec conversion directe.",
+        "de": "Entwicklung einer leistungsstarken, zweisprachigen Mobile-First-Website und Optimierung für generative Suchmaschinen (KI) mit direkter Konversion.",
+        "ar": "تطوير موقع ويب ثنائي اللغة ومتوافق أولاً مع الهواتف المحمولة وعالي الأداء، مع تحسينه لمحركات البحث التوليدية (الذكاء الاصطناعي) لتحقيق تحويل مباشر.",
+        "zh": "开发高性能、移动优先的双语静态网站，并针对生成式AI搜索引擎（GEO）进行优化以实现直接转化。",
+        "ja": "高性能なモバイルファースト・バイリンガル静的サイトの開発、および直接的なコンバージョンを実現する生成AI検索エンジン（GEO）への最適化。"
+      },
+      "tags": [
+        "Vanilla JS",
+        "GEO (Generative Engine Optimization)",
+        "Node.js Build",
+        "Data-Driven Architecture"
+      ],
+      "media": {
+        "src": "",
         "alt": {
-          "es": "Resultados de búsqueda generativa por IA (GEO) para Mimo Senior — Captura 2",
-          "br": "Resultados de busca generativa por IA (GEO) para Mimo Senior — Captura 2",
-          "en": "Generative AI search results (GEO) for Mimo Senior — Screenshot 2",
-          "fr": "Résultats de recherche générative par IA (GEO) pour Mimo Senior — Capture 2",
-          "de": "Generative KI-Suchergebnisse (GEO) für Mimo Senior — Screenshot 2",
-          "ar": "نتائج البحث التوليدي بالذكاء الاصطناعي (GEO) لـ Mimo Senior - لقطة شاشة 2",
-          "zh": "Mimo Senior 生成式AI搜索结果 (GEO) — 截图 2",
-          "ja": "Mimo Senior 生成AI検索結果 (GEO) — スクリーンショット 2"
+          "es": "Interfaz de la plataforma web mobile-first de Mimo Senior",
+          "br": "Interface da plataforma web mobile-first da Mimo Senior",
+          "en": "Mimo Senior mobile-first web platform interface",
+          "fr": "Interface de la plateforme web mobile-first de Mimo Senior",
+          "de": "Schnittstelle der Mobile-First-Webplattform von Mimo Senior",
+          "ar": "واجهة منصة الويب المتوافقة أولاً مع الهواتف المحمولة لـ Mimo Senior",
+          "zh": "Mimo Senior 移动优先Web平台界面",
+          "ja": "Mimo Senior モバイルファーストWebプラットフォームのインターフェース"
+        },
+        "title": {
+          "es": "Plataforma Web Mimo Senior",
+          "br": "Plataforma Web Mimo Senior",
+          "en": "Mimo Senior Web Platform",
+          "fr": "Plateforme Web Mimo Senior",
+          "de": "Mimo Senior Webplattform",
+          "ar": "منصة الويب Mimo Senior",
+          "zh": "Mimo Senior Web平台",
+          "ja": "Mimo Senior Webプラットフォーム"
         },
         "placeholder": {
           "enabled": true,
-          "seoText": "Indexación exitosa del proyecto web en motores generativos de IA"
-        }
+          "seoText": "Desarrollo web estático bilingüe y optimización para respuestas de inteligencia artificial (GEO)"
+        },
+        "r2Path": "paginahv/sr-0.webp"
+      },
+      "projectUrl": "https://mimosenior.com/",
+      "projectButtonLabel": {
+        "es": "Ver sitio web",
+        "br": "Ver site",
+        "en": "View website",
+        "fr": "Voir le site web",
+        "de": "Website anzeigen",
+        "ar": "عرض الموقع الإلكتروني",
+        "zh": "访问网站",
+        "ja": "Webサイトを見る"
+      },
+      "showProjectButton": true,
+      "extended": {
+        "paragraphs": {
+          "es": [
+            "Mimo Senior requería una plataforma web bilingüe (español/inglés) y optimizada para dispositivos móviles que pudiera actualizarse de forma masiva sin la sobrecarga, vulnerabilidades ni costes de mantenimiento de un CMS tradicional o una base de datos. Para resolverlo, diseñé una arquitectura a medida basada en una 'fuente única de verdad': un solo archivo estructurado en JSON (site-data.json). Mediante un script de construcción personalizado en Node.js, todo el contenido, el SEO y las traducciones se validan y se prerenderizan en un build que genera código HTML, CSS y Vanilla JS puramente estático, garantizando la máxima velocidad de carga y una seguridad infranqueable.",
+            "A pesar de carecer de frameworks pesados en producción, el sitio web ofrece una experiencia dinámica altamente interactiva para el usuario final. Desarrollé herramientas nativas y ligeras integradas en el flujo de navegación, incluyendo formularios estructurados por pasos, asistentes de selección condicionales basados en las necesidades del cliente y una calculadora de consumos automatizada. Todo este ecosistema converge de forma fluida hacia la generación de resúmenes de pedidos listos para ser enviados mediante la API nativa de WhatsApp, acortando drásticamente la brecha de conversión en el canal de atención al cliente.",
+            "La ligereza del código y una rigurosa estructura de datos estructurados (Schema.org) no solo optimizaron el rendimiento técnico, sino que desbloquearon un rendimiento comercial extraordinario. A solo 6 días de su lanzamiento, la plataforma logró integrarse con éxito en las búsquedas avanzadas de Google y en los nuevos resultados generativos de Inteligencia Artificial mediante técnicas de GEO (Generative Engine Optimization). El impacto directo de esta estrategia se tradujo en una captación orgánica inmediata, registrando nuevas ventas para el cliente en menos de una semana desde la publicación del proyecto."
+          ],
+          "br": [
+            "A Mimo Senior exigia uma plataforma web bilíngue (espanhol/inglês) e otimizada para dispositivos móveis que pudesse ser atualizada massivamente sem a sobrecarga, vulnerabilidades ou custos de manutenção de um CMS tradicional ou banco de dados. Para resolver isso, desenvolvi uma arquitetura sob medida baseada em uma 'fonte única da verdade': um único arquivo JSON estruturado (site-data.json). Por meio de um script de compilação personalizado em Node.js, todo o conteúdo, SEO e traduções são validados e pré-renderizados em um build que gera código HTML, CSS e Vanilla JS puramente estático, garantindo máxima velocidade de carregamento e segurança blindada.",
+            "Apesar da ausência de frameworks pesados em produção, o site oferece uma experiência dinâmica altamente interativa para o usuário final. Desenvolvi ferramentas nativas e leves integradas ao fluxo de navegação, incluindo formulários estruturados em etapas, assistentes de seleção condicionais baseados nas necessidades do cliente e uma calculadora de consumo automatizada. Todo esse ecossistema converge de forma fluida para a geração de resumos de pedidos prontos para serem enviados via API nativa do WhatsApp, reduzindo drasticamente a lacuna de conversão no canal de atendimento ao cliente.",
+            "A leveza do código e uma estrutura rigorosa de dados estruturados (Schema.org) não apenas otimizaram o desempenho técnico, mas também desbloquearam um resultado comercial extraordinário. Apenas 6 dias após o seu lançamento, a plataforma integrou-se com sucesso nas buscas avançadas do Google e nos novos resultados generativos de Inteligência Artificial por meio de técnicas de GEO (Generative Engine Optimization). O impacto direto dessa estratégia traduziu-se em captação orgânica imediata, registrando novas vendas para o cliente em menos de uma semana desde a publicação do projeto."
+          ],
+          "en": [
+            "Mimo Senior required a bilingual (Spanish/English) and mobile-optimized web platform that could be updated massively without the overhead, vulnerabilities, or maintenance costs of a traditional CMS or database. To solve this, I designed a custom architecture based on a 'single source of truth': a single structured JSON file (site-data.json). Using a custom build script in Node.js, all content, SEO, and translations are validated and pre-rendered into a build that generates purely static HTML, CSS, and Vanilla JS, ensuring maximum loading speed and bulletproof security.",
+            "Despite lacking heavy frameworks in production, the website delivers a highly interactive and dynamic experience for the end user. I developed native, lightweight tools integrated into the navigation flow, including multi-step structured forms, conditional selection assistants based on user needs, and an automated consumption calculator. This entire ecosystem converges seamlessly toward generating order summaries ready to be sent via the native WhatsApp API, drastically shortening the conversion gap in the customer service channel.",
+            "The lightweight code and a rigorous structured data implementation (Schema.org) not only optimized technical performance but also unlocked extraordinary commercial results. Just 6 days after its launch, the platform successfully integrated into Google advanced searches and the new AI generative results through GEO (Generative Engine Optimization) techniques. The direct impact of this strategy translated into immediate organic acquisition, driving new sales for the client in less than a week since the project was published."
+          ],
+          "fr": [
+            "Mimo Senior exigeait une plateforme web bilingue (espagnol/anglais) et optimisée pour les mobiles qui puisse être mise à jour massivement sans les lourdeurs, vulnérabilités ou coûts de maintenance d'un CMS traditionnel ou d'une base de données. Pour y répondre, j'ai conçu une architecture sur mesure basée sur une 'source unique de vérité' : un seul fichier JSON structuré (site-data.json). Grâce à un script de construction personnalisé en Node.js, tout le contenu, le référencement (SEO) et les traductions sont validés et pré-rendus dans un build qui génère du code HTML, CSS et Vanilla JS purement statique, garantissant une vitesse de chargement maximale et une sécurité absolue.",
+            "Bien que la production soit exempte de frameworks lourds, le site web offre une expérience dynamique et hautement interactive pour l'utilisateur final. J'ai développé des outils natifs et légers intégrés au flux de navigation, notamment des formulaires structurés par étapes, des assistants de sélection conditionnels basés sur les besoins des clients et un calculateur de consommation automatisé. Tout cet écosystème converge de manière fluide vers la génération de résumés de commandes prêts à être envoyés via l'API native de WhatsApp, réduisant considérablement le délai de conversion dans le canal de service client.",
+            "La légèreté du code et une implémentation rigoureuse des données structurées (Schema.org) ont non seulement optimisé les performances techniques, mais ont également généré des résultats commerciaux extraordinaires. À peine 6 jours après son lancement, la plateforme s'est intégrée avec succès dans les recherches avancées de Google et dans les nouveaux résultats génératifs de l'Intelligence Artificielle grâce aux techniques de GEO (Generative Engine Optimization). L'impact direct de cette stratégie s'est traduit par une acquisition organique immédiate, enregistrant de nouvelles ventes pour le client en moins d'une semaine après la publication du projet."
+          ],
+          "de": [
+            "Mimo Senior benötigte eine zweisprachige (Spanisch/Englisch) und für Mobilgeräte optimierte Webplattform, die ohne den Overhead, die Schwachstellen oder die Wartungskosten eines traditionellen CMS oder einer Datenbank massiv aktualisiert werden konnte. Um dies zu lösen, habe ich eine maßgeschneiderte Architektur entwickelt, die auf einer 'Single Source of Truth' basiert: einer einzigen strukturierten JSON-Datei (site-data.json). Über ein benutzerdefiniertes Build-Skript in Node.js werden alle Inhalte, SEO-Daten und Übersetzungen validiert und in einem Build vorgerendert, der rein statischen HTML-, CSS- und Vanilla-JS-Code erzeugt. Dies garantiert maximale Ladegeschwindigkeit und absolute Sicherheit.",
+            "Obwohl in der Produktionsumgebung auf schwere Frameworks verzichtet wurde, bietet die Website dem Endnutzer ein hochgradig interaktives und dynamisches Erlebnis. Ich habe native, leichtgewichtige Tools entwickelt, die in den Navigationsfluss integriert sind, darunter mehrstufige strukturierte Formulare, bedingte Auswahlassistenten basierend auf den Kundenbedürfnissen und ein automatisierter Verbrauchsrechner. Dieses gesamte Ökosystem führt nahtlos zur Erstellung von Bestellzusammenfassungen, die über die native WhatsApp-API versendet werden können, wodurch die Konversionslücke im Kundenservice-Kanal drastisch verkürzt wird.",
+            "Der schlanke Code und eine konsequente Implementierung strukturierter Daten (Schema.org) optimierten nicht nur die technische Performance, sondern führten auch zu außergewöhnlichen kommerziellen Ergebnissen. Nur 6 Tage nach dem Start wurde die Plattform durch GEO-Techniken (Generative Engine Optimization) erfolgreich in die erweiterten Google-Suchen und die neuen generativen KI-Ergebnisse integriert. Die direkte Auswirkung dieser Strategie zeigte sich in einer sofortigen organischen Nutzergewinnung, die dem Kunden in weniger als einer Woche nach Veröffentlichung des Projekts neue Umsätze einbrachte."
+          ],
+          "ar": [
+            "كان مشروع Mimo Senior يتطلب منصة ويب ثنائية اللغة (الإسبانية/الإنجليزية) ومحسنة للهواتف المحمولة تتيح تحديث المحتوى بشكل شامل دون أعباء أو ثغرات أو تكاليف صيانة أنظمة إدارة المحتوى التقليدية (CMS) أو قواعد البيانات. ولحل هذه المشكلة، قمت بتصميم بنية مخصصة تعتمد على 'مصدر واحد للحقيقة': ملف JSON مهيكل واحد (site-data.json). ومن خلال برنامج نصي مخصص للبناء في Node.js، يتم التحقق من صحة المحتوى بالكامل وتحسين محركات البحث والترجمات، ثم يتم عرضها مسبقًا لإنتاج أكواد HTML وCSS وVanilla JS استاتيكية تمامًا، مما يضمن أقصى سرعة تحميل وأمانًا مطلقًا.",
+            "على الرغم من خلو الموقع من أطر العمل الثقيلة في مرحلة الإنتاج، إلا أنه يقدم تجربة ديناميكية وتفاعلية للغاية للمستخدم النهائي. لقد قمت بتطوير أدوات مدمجة وخفيفة الوزن داخل مسار التصفح، بما في ذلك نماذج منظمة ومقسمة إلى خطوات، ومساعدي اختيار مشروطين يعتمدون على احتياجات العميل، وحاسبة استهلاك مؤتمتة. يتقارب هذا النظام البيئي بأكمله بسلاسة نحو إنشاء ملخصات طلبات جاهزة للإرسال عبر واجهة برمجة تطبيقات WhatsApp الأصلية، مما يقلص فجوة التحويل في قنوات خدمة العملاء بشكل كبير.",
+            "إن خفة الكود والالتزام الصارم ببنية البيانات المنظمة (Schema.org) لم تقتصر على تحسين الأداء التقني فحسب، بل حققت أيضًا نتائج تجارية استثنائية. فبعد 6 أيام فقط من إطلاقها، نجحت المنصة في الاندماد ضمن عمليات البحث المتقدمة في Google وفي نتائج الذكاء الاصطناعي التوليدي الجديدة باستخدام تقنيات GEO (تحسين محركات البحث التوليدية). وقد تُرجم الأثر المباشر لهذه الاستراتيجية إلى جذب فوري للعملاء بشكل طبيعي، ومبيعات جديدة لصالح العميل في أقل من أسبوع من نشر المشروع."
+          ],
+          "zh": [
+            "Mimo Senior 需要一个双语（西班牙语/英语）且移动优先的Web平台，能够进行大规模内容更新，同时免受传统CMS或数据库带来的系统冗余、安全漏洞或高昂维护成本的困扰。为此，我设计了一种基于“单一事实来源”的定制架构：一个结构化的JSON文件（site-data.json）。通过Node.js编写的自定义构建脚本，所有内容、SEO和翻译在构建阶段即完成验证和预渲染，最终生成纯静态的HTML、CSS和Vanilla JS代码，从而确保了极速的加载响应和坚不可摧的安全性。",
+            "尽管在生产环境中没有使用任何笨重的第三方框架，该网站依然为最终用户提供了高度互动和动态的流畅体验。我开发了深度整合在导航流程中的原生轻量化工具，包括分步式结构化表单、基于用户需求的条件分支选择助手以及自动化消耗计算器。整个生态系统无缝对接，最终生成可直接通过本地WhatsApp API发送的订单摘要，大幅缩短了客户服务渠道中的转化路径。",
+            "轻量化的代码和严谨的结构化数据（Schema.org）不仅最大化了技术性能，更解锁了惊人的商业表现。在网站上线仅6天后，该平台便通过GEO（生成式引擎优化）技术成功切入Google高级搜索及全新的人工智能生成式搜索结果中。这一策略的直接影响迅速转化为即时性的自然流量获取，在项目发布不到一周的时间内便为客户带来了全新的实质性销售转化。"
+          ],
+          "ja": [
+            "Mimo Seniorは、従来のCMSやデータベースがもたらすシステム負荷、脆弱性、メンテナンスコストを排除しつつ、大量のコンテンツを更新できる、バイリンガル（スペイン語/英語）かつモバイルに最適化されたWebプラットフォームを必要としていました。これを解決するため、「単一の真実のソース」となる1つの構造化されたJSONファイル（site-data.json）をベースにしたカスタムアーキテクチャを設計しました。Node.jsによる独自のビルドスクリプトを用いて、すべてのコンテンツ、SEO、翻訳をビルド時に検証・プリレンダリングし、純粋な静的HTML、CSS、Vanilla JSコードを出力することで、圧倒的な表示速度 feather と強固なセキュリティを担保しました。",
+            "本番環境に重いフレームワークを一切導入していないにもかかわらず、エンドユーザーに高度なインタラクティブ性とダイナミックな体験を提供します。ナビゲーションフローにシームレスに組み込まれた、ステップ型フォーム、ユーザーのニーズに応じた条件分岐型選択アシスタント、自動消費量計算ツールなどの軽量なネイティブ機能を開発しました。このエコシステム全体が、WhatsAppのネイティブAPIを介して即座に送信できる注文サマリーの生成へとスムーズに繋がり、カスタマーサービスにおけるコンバージョンへの障壁を劇的に短縮しています。",
+            "コードの軽量化と構造化データ（Schema.org）の厳格な設計は、技術的パフォーマンスを最適化しただけでなく、驚異的な商業成果をもたらしました。ローンチからわずか6日後、このプラットフォームはGEO（生成AI検索エンジン最適化）技術を通じて、Googleの高度な検索や新しいAIの生成結果へのインデックスに成功しました。この戦略の直接的な効果は、即座のオーガニック獲得へと繋がり、プロジェクト公開から1週間足らずでクライアントに新しい売上をもたらしました。"
+          ]
+        },
+        "images": [
+          {
+            "r2Path": "paginahv/sr-1.webp",
+            "alt": {
+              "es": "Resultados de búsqueda generativa por IA (GEO) para Mimo Senior — Captura 1",
+              "br": "Resultados de busca generativa por IA (GEO) para Mimo Senior — Captura 1",
+              "en": "Generative AI search results (GEO) for Mimo Senior — Screenshot 1",
+              "fr": "Résultats de recherche générative par IA (GEO) pour Mimo Senior — Capture 1",
+              "de": "Generative KI-Suchergebnisse (GEO) für Mimo Senior — Screenshot 1",
+              "ar": "نتائج البحث التوليدي بالذكاء الاصطناعي (GEO) لـ Mimo Senior - لقطة شاشة 1",
+              "zh": "Mimo Senior 生成式AI搜索结果 (GEO) — 截图 1",
+              "ja": "Mimo Senior 生成AI検索結果 (GEO) — スクリーンショット 1"
+            },
+            "placeholder": {
+              "enabled": true,
+              "seoText": "Optimización GEO para posicionamiento en respuestas de Inteligencia Artificial"
+            }
+          },
+          {
+            "r2Path": "paginahv/sr-2.webp",
+            "alt": {
+              "es": "Resultados de búsqueda generativa por IA (GEO) para Mimo Senior — Captura 2",
+              "br": "Resultados de busca generativa por IA (GEO) para Mimo Senior — Captura 2",
+              "en": "Generative AI search results (GEO) for Mimo Senior — Screenshot 2",
+              "fr": "Résultats de recherche générative par IA (GEO) pour Mimo Senior — Capture 2",
+              "de": "Generative KI-Suchergebnisse (GEO) für Mimo Senior — Screenshot 2",
+              "ar": "نتائج البحث التوليدي بالذكاء الاصطناعي (GEO) لـ Mimo Senior - لقطة شاشة 2",
+              "zh": "Mimo Senior 生成式AI搜索结果 (GEO) — 截图 2",
+              "ja": "Mimo Senior 生成AI検索結果 (GEO) — スクリーンショット 2"
+            },
+            "placeholder": {
+              "enabled": true,
+              "seoText": "Indexación exitosa del proyecto web en motores generativos de IA"
+            }
+          }
+        ],
+        "keywords": [
+          "GEO",
+          "Generative Engine Optimization",
+          "Vanilla JS",
+          "Node.js build",
+          "Data-driven web",
+          "WhatsApp Conversion",
+          "Static Site Generation",
+          "SEO",
+          "Schema.org",
+          "Bilingual Web"
+        ],
+        "youtubeId": ""
       }
-    ],
-    "keywords": [
-      "GEO",
-      "Generative Engine Optimization",
-      "Vanilla JS",
-      "Node.js build",
-      "Data-driven web",
-      "WhatsApp Conversion",
-      "Static Site Generation",
-      "SEO",
-      "Schema.org",
-      "Bilingual Web"
-    ],
-    "youtubeId": ""
-  }
-}
-
+    }
   ],
   "aiClassification": {
     "visible": true,
@@ -2391,6 +2420,7 @@
         "hero",
         "profile",
         "expertisePreview",
+        "multimediaPreview",
         "collaboration",
         "availability",
         "resources",
@@ -2499,6 +2529,22 @@
         "contactIntro",
         "wizard",
         "directContact"
+      ]
+    },
+    "/multimedia": {
+      "title": {
+        "es": "Portafolio Multimedia",
+        "br": "Portfólio Multimídia",
+        "en": "Multimedia Portfolio",
+        "fr": "Portfolio multimédia",
+        "de": "Multimedia-Portfolio",
+        "ar": "معرض الوسائط المتعددة",
+        "zh": "多媒体作品集",
+        "ja": "マルチメディアポートフォリオ"
+      },
+      "blocks": [
+        "multimediaPortfolio",
+        "ctaBand"
       ]
     }
   },
@@ -3100,5 +3146,237 @@
       "placeholderPath": "img/me.png"
     },
     "localPlaceholder": "img/me.png"
+  },
+  "multimedia": {
+    "visible": true,
+    "eyebrow": {
+      "es": "Portafolio Multimedia",
+      "br": "Portfólio Multimídia",
+      "en": "Multimedia Portfolio",
+      "fr": "Portfolio multimédia",
+      "de": "Multimedia-Portfolio",
+      "ar": "معرض الوسائط المتعددة",
+      "zh": "多媒体作品集",
+      "ja": "マルチメディアポートフォリオ"
+    },
+    "heading": {
+      "es": "Portafolio Multimedia",
+      "br": "Portfólio Multimídia",
+      "en": "Multimedia Portfolio",
+      "fr": "Portfolio multimédia",
+      "de": "Multimedia-Portfolio",
+      "ar": "معرض الوسائط المتعددة",
+      "zh": "多媒体作品集",
+      "ja": "マルチメディアポートフォリオ"
+    },
+    "lead": {
+      "es": "Selección de proyectos audiovisuales, producción multimedia y contenido digital publicado en plataformas externas. Cada recurso conserva el enlace a su publicación original.",
+      "br": "Seleção de projetos audiovisuais, produção multimídia e conteúdo digital publicado em plataformas externas. Cada item mantém o link para a publicação original.",
+      "en": "A selection of audiovisual projects, multimedia production and digital content published on external platforms. Each item keeps a link to its original post.",
+      "fr": "Sélection de projets audiovisuels, de production multimédia et de contenu digital publié sur des plateformes externes. Chaque élément conserve le lien vers sa publication originale.",
+      "de": "Auswahl audiovisueller Projekte, Multimedia-Produktion und digitaler Inhalte auf externen Plattformen. Jeder Eintrag verlinkt zum Originalbeitrag.",
+      "ar": "مختارات من المشاريع السمعية البصرية وإنتاج الوسائط المتعددة والمحتوى الرقمي المنشور على منصات خارجية. يحتفظ كل عنصر برابط المنشور الأصلي.",
+      "zh": "精选视听项目、多媒体制作和发布于外部平台的数字内容。每条内容均保留原帖链接。",
+      "ja": "外部プラットフォームで公開された映像プロジェクト、マルチメディア制作、デジタルコンテンツのセレクション。各アイテムに元の投稿へのリンクがあります。"
+    },
+    "previewEyebrow": {
+      "es": "Multimedia",
+      "br": "Multimídia",
+      "en": "Multimedia",
+      "fr": "Multimédia",
+      "de": "Multimedia",
+      "ar": "الوسائط",
+      "zh": "多媒体",
+      "ja": "マルチメディア"
+    },
+    "previewHeading": {
+      "es": "Creatividad que se convierte en resultados",
+      "br": "Criatividade que se transforma em resultados",
+      "en": "Creativity that turns into results",
+      "fr": "La créativité qui se transforme en résultats",
+      "de": "Kreativität, die zu Ergebnissen wird",
+      "ar": "إبداع يتحول إلى نتائج",
+      "zh": "将创意转化为成果",
+      "ja": "結果につながるクリエイティビティ"
+    },
+    "previewLead": {
+      "es": "Explora una selección de proyectos audiovisuales, producción multimedia y contenido digital desarrollado para diferentes plataformas.",
+      "br": "Explore uma seleção de projetos audiovisuais, produção multimídia e conteúdo digital desenvolvido para diferentes plataformas.",
+      "en": "Explore a selection of audiovisual projects, multimedia production and digital content created for different platforms.",
+      "fr": "Explorez une sélection de projets audiovisuels, de production multimédia et de contenu digital créé pour différentes plateformes.",
+      "de": "Entdecken Sie eine Auswahl audiovisueller Projekte, Multimedia-Produktion und digitaler Inhalte für verschiedene Plattformen.",
+      "ar": "استكشف مختارات من المشاريع السمعية البصرية وإنتاج الوسائط المتعددة والمحتوى الرقمي لمختلف المنصات.",
+      "zh": "探索为不同平台创作的视听项目、多媒体制作和数字内容精选。",
+      "ja": "さまざまなプラットフォーム向けに制作された映像プロジェクト、マルチメディア制作、デジタルコンテンツをご覧ください。"
+    },
+    "ctaLabel": {
+      "es": "Explorar portafolio multimedia",
+      "br": "Explorar portfólio multimídia",
+      "en": "Explore multimedia portfolio",
+      "fr": "Explorer le portfolio multimédia",
+      "de": "Multimedia-Portfolio entdecken",
+      "ar": "استكشف معرض الوسائط",
+      "zh": "探索多媒体作品集",
+      "ja": "マルチメディアポートフォリオを見る"
+    },
+    "items": [
+      {
+        "id": "instagram-001",
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DX_KBDJJK_8/",
+        "providerId": "DX_KBDJJK_8",
+        "title": {
+          "es": "Reel de Instagram · 001",
+          "br": "Reel do Instagram · 001",
+          "en": "Instagram Reel · 001",
+          "fr": "Reel Instagram · 001",
+          "de": "Instagram-Reel · 001",
+          "ar": "ريل إنستغرام · 001",
+          "zh": "Instagram 短视频 · 001",
+          "ja": "Instagramリール · 001"
+        },
+        "description": {
+          "es": "Publicación audiovisual publicada en Instagram. Título y descripción editables en el manifiesto de contenido hasta disponer de metadatos verificados.",
+          "br": "Publicação audiovisual publicada no Instagram. Título e descrição editáveis no manifesto de conteúdo.",
+          "en": "Audiovisual post published on Instagram. Title and description are editable in the content manifest until verified metadata is available.",
+          "fr": "Publication audiovisuelle publiée sur Instagram. Titre et description modifiables dans le manifeste de contenu.",
+          "de": "Audiovisueller Beitrag auf Instagram. Titel und Beschreibung im Content-Manifest editierbar.",
+          "ar": "منشور سمعي بصري على إنستغرام. العنوان والوصف قابلان للتحرير في ملف المحتوى.",
+          "zh": "发布于 Instagram 的视听帖子。标题和描述可在内容清单中编辑。",
+          "ja": "Instagramに公開された視聴覚投稿。タイトルと説明はコンテンツマニフェストで編集できます。"
+        },
+        "category": {
+          "es": "Contenido digital · Reel",
+          "br": "Conteúdo digital · Reel",
+          "en": "Digital content · Reel",
+          "fr": "Contenu digital · Reel",
+          "de": "Digitaler Inhalt · Reel",
+          "ar": "محتوى رقمي · ريل",
+          "zh": "数字内容 · 短视频",
+          "ja": "デジタルコンテンツ · リール"
+        },
+        "tags": [
+          "Instagram",
+          "Reel",
+          "Contenido digital"
+        ],
+        "thumbnail": "",
+        "publishedAt": null,
+        "status": "published",
+        "order": 1,
+        "aspectRatio": "9:16",
+        "featured": true,
+        "embeddable": true
+      },
+      {
+        "id": "instagram-002",
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DVn4_44FXjB/",
+        "providerId": "DVn4_44FXjB",
+        "title": {
+          "es": "Reel de Instagram · 002",
+          "br": "Reel do Instagram · 002",
+          "en": "Instagram Reel · 002",
+          "fr": "Reel Instagram · 002",
+          "de": "Instagram-Reel · 002",
+          "ar": "ريل إنستغرام · 002",
+          "zh": "Instagram 短视频 · 002",
+          "ja": "Instagramリール · 002"
+        },
+        "description": {
+          "es": "Publicación audiovisual publicada en Instagram. Título y descripción editables en el manifiesto de contenido hasta disponer de metadatos verificados.",
+          "br": "Publicação audiovisual publicada no Instagram. Título e descrição editáveis no manifesto de conteúdo.",
+          "en": "Audiovisual post published on Instagram. Title and description are editable in the content manifest until verified metadata is available.",
+          "fr": "Publication audiovisuelle publiée sur Instagram. Titre et description modifiables dans le manifeste de contenu.",
+          "de": "Audiovisueller Beitrag auf Instagram. Titel und Beschreibung im Content-Manifest editierbar.",
+          "ar": "منشور سمعي بصري على إنستغرام. العنوان والوصف قابلان للتحرير في ملف المحتوى.",
+          "zh": "发布于 Instagram 的视听帖子。标题和描述可在内容清单中编辑。",
+          "ja": "Instagramに公開された視聴覚投稿。タイトルと説明はコンテンツマニフェストで編集できます。"
+        },
+        "category": {
+          "es": "Contenido digital · Reel",
+          "br": "Conteúdo digital · Reel",
+          "en": "Digital content · Reel",
+          "fr": "Contenu digital · Reel",
+          "de": "Digitaler Inhalt · Reel",
+          "ar": "محتوى رقمي · ريل",
+          "zh": "数字内容 · 短视频",
+          "ja": "デジタルコンテンツ · リール"
+        },
+        "tags": [
+          "Instagram",
+          "Reel",
+          "Contenido digital"
+        ],
+        "thumbnail": "",
+        "publishedAt": null,
+        "status": "published",
+        "order": 2,
+        "aspectRatio": "9:16",
+        "featured": true,
+        "embeddable": true
+      },
+      {
+        "id": "youtube-003",
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=cFAvf2oLWyY",
+        "providerId": "cFAvf2oLWyY",
+        "title": {
+          "es": "MEMENTO AMORIS Ft Luna",
+          "br": "MEMENTO AMORIS Ft Luna",
+          "en": "MEMENTO AMORIS Ft Luna",
+          "fr": "MEMENTO AMORIS Ft Luna",
+          "de": "MEMENTO AMORIS Ft Luna",
+          "ar": "MEMENTO AMORIS Ft Luna",
+          "zh": "MEMENTO AMORIS Ft Luna",
+          "ja": "MEMENTO AMORIS Ft Luna"
+        },
+        "description": {
+          "es": "Video publicado en YouTube por Joe.",
+          "br": "Vídeo publicado no YouTube por Joe.",
+          "en": "Video published on YouTube by Joe.",
+          "fr": "Vidéo publiée sur YouTube par Joe.",
+          "de": "Von Joe auf YouTube veröffentlichtes Video.",
+          "ar": "فيديو نشره Joe على يوتيوب.",
+          "zh": "Joe 在 YouTube 发布的视频。",
+          "ja": "JoeがYouTubeに公開した動画。"
+        },
+        "category": {
+          "es": "Video · Producción audiovisual",
+          "br": "Vídeo · Produção audiovisual",
+          "en": "Video · Audiovisual production",
+          "fr": "Vidéo · Production audiovisuelle",
+          "de": "Video · Audiovisuelle Produktion",
+          "ar": "فيديو · إنتاج سمعي بصري",
+          "zh": "视频 · 视听制作",
+          "ja": "動画 · 映像制作"
+        },
+        "tags": [
+          "YouTube",
+          "Video"
+        ],
+        "thumbnail": "https://i.ytimg.com/vi/cFAvf2oLWyY/hqdefault.jpg",
+        "publishedAt": null,
+        "status": "published",
+        "order": 3,
+        "aspectRatio": "16:9",
+        "featured": true,
+        "embeddable": true
+      }
+    ]
+  },
+  "seoByRoute": {
+    "/multimedia": {
+      "description": {
+        "es": "Portafolio multimedia de Josueth Acevedo Cruz: proyectos audiovisuales, producción multimedia, contenido digital, video y storytelling para plataformas sociales.",
+        "br": "Portfólio multimídia de Josueth Acevedo Cruz: projetos audiovisuais, produção multimídia e conteúdo digital.",
+        "en": "Multimedia portfolio of Josueth Acevedo Cruz: audiovisual projects, multimedia production, digital content and video storytelling.",
+        "fr": "Portfolio multimédia de Josueth Acevedo Cruz : projets audiovisuels, production multimédia et contenu digital.",
+        "de": "Multimedia-Portfolio von Josueth Acevedo Cruz: audiovisuelle Projekte, Produktion und digitale Inhalte.",
+        "ar": "معرض الوسائط المتعددة لخوسويث أسيڤيدو كروز: مشاريع سمعية بصرية وإنتاج وسائط ومحتوى رقمي.",
+        "zh": "Josueth Acevedo Cruz 多媒体作品集：视听项目、多媒体制作与数字内容。",
+        "ja": "Josueth Acevedo Cruzのマルチメディアポートフォリオ：映像プロジェクト、制作、デジタルコンテンツ。"
+      }
+    }
   }
 }
