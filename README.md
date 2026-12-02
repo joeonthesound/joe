@@ -106,6 +106,7 @@ cualquier idioma agregando su clave (`"fr": "..."`, `"ja": "..."`, etc.).
 | **DISPONIBILIDAD** (lista + pastillas) | `availability` | bloque `availability` |
 | **RECURSOS** (CV, portafolio, prensa…) | `resources.items` | bloque `resources` |
 | **PROYECTOS** (tarjetas clicables) | `projects` | bloque `projects` |
+| **PORTAFOLIO MULTIMEDIA** (galería + home) | `multimedia` (`items[]`) | bloques `multimediaPortfolio` / `multimediaPreview` — ver [docs/multimedia-portfolio.md](docs/multimedia-portfolio.md) |
 | Contenido del **MODAL** de un proyecto | `projects[n].extended` | párrafos, imágenes, keywords, video |
 | **CLASIFICACIÓN IA** (sección + datos ATS) | `aiClassification` | bloque `aiClassification` |
 | **BANDA CTA** ("¿Tu empresa necesita…?") | `ctaBand` | bloque `ctaBand` |
