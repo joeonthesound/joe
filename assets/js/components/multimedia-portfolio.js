@@ -114,6 +114,13 @@ export function createMultimedia(ctx) {
     document.head.appendChild(jsonLdEl);
   }
 
+  function skillsHtml(m) {
+    const skills = t(m.skills) || [];
+    if (!Array.isArray(skills) || !skills.length) return "";
+    return '<div class="pill-cloud media-skills reveal" aria-label="' + esc(t(m.heading)) + '">' +
+      skills.map((s) => '<span class="pill pill-accent">' + esc(s) + "</span>").join("") + "</div>";
+  }
+
   function renderPreview() {
     const m = data.multimedia || {};
     if (!isVisible(m) || !items().length) return "";
@@ -122,6 +129,7 @@ export function createMultimedia(ctx) {
     const shown = (featured.length ? featured : items()).slice(0, 3);
     return '<section class="section multimedia-preview"><div class="container">' +
       ctx.renderer.sectionHead(m.previewEyebrow || m.eyebrow, m.previewHeading || m.heading, m.previewLead || m.lead) +
+      skillsHtml(m) +
       '<div class="media-grid media-grid-preview">' + shown.map(card).join("") + "</div>" +
       '<div style="margin-top:26px" class="reveal"><a class="btn btn-primary" href="' +
       esc(ctx.router.toUrl("/multimedia")) + '">' + esc(t(m.ctaLabel)) + "</a></div>" +
@@ -136,6 +144,7 @@ export function createMultimedia(ctx) {
     injectJSONLD(list);
     return '<section class="section" style="padding-top:calc(var(--header-h) + 56px)"><div class="container">' +
       ctx.renderer.sectionHead(m.eyebrow, m.heading, m.lead) +
+      skillsHtml(m) +
       (list.length
         ? '<div class="media-grid">' + list.map(card).join("") + "</div>"
         : '<p class="lead">' + esc(ui("multimediaUnavailable")) + "</p>") +

@@ -141,6 +141,21 @@ respetado por los estilos globales existentes.
 | 001 | instagram.com/p/DX_KBDJJK_8 | oEmbed público: es Reel, sin título público | Fachada + iframe IG bajo demanda |
 | 002 | instagram.com/p/DVn4_44FXjB | oEmbed público: es Reel, sin título público | Fachada + iframe IG bajo demanda |
 | 003 | youtube.com/watch?v=cFAvf2oLWyY | oEmbed: «MEMENTO AMORIS Ft Luna», autor Joe, miniatura HQ | Fachada con miniatura + iframe youtube-nocookie |
+| 004 | instagram.com/p/DgGWirGp3Kk | oEmbed público: es Reel, sin título público | Fachada + iframe IG bajo demanda |
+| 005 | instagram.com/p/DdMo1XeJkdc | oEmbed público: es Reel, sin título público | Fachada + iframe IG bajo demanda |
+| 006 | instagram.com/p/Daa9BwFpHJP | oEmbed público: es Reel, sin título público | Fachada + iframe IG bajo demanda |
+
+Propósito comercial de la sección: demostrar con trabajo real las habilidades
+contratables del autor. El copy localizado (`multimedia.lead`,
+`multimedia.previewLead`, `multimedia.skills` y la descripción de cada
+recurso) lo expresa sin inventar clientes ni resultados: planificación y
+preproducción, dirección y filmmaking, edición de video, postproducción,
+IA aplicada a la producción, dirección creativa, estrategia de contenido y
+storytelling audiovisual. Esas habilidades ya constan en el sitio
+(`expertise.cards`: «Producción creativa y audiovisual», «IA aplicada y
+automatización»). La lista visible de habilidades se edita en
+`multimedia.skills` (array por idioma); se muestra como nube de pastillas
+en la página y en la vista previa del home.
 
 Los títulos de Instagram son etiquetas neutras editables («Reel de
 Instagram · 001/002»): no se inventaron títulos ni descripciones.

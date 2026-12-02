@@ -726,3 +726,5 @@ body.modal-open{overflow:hidden}
 .media-original{margin-top:auto;padding-top:8px;font-weight:600;font-size:.88rem}
 .media-unavailable{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);padding:20px;text-align:center}
 @media(max-width:640px){.ratio-9-16{max-height:480px}.media-body{padding:16px}}
+
+.media-skills{margin:-14px 0 28px}
